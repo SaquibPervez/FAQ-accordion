@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.tailwindcss.com/"></script>
+
+  <title>Frontend Mentor | FAQ accordion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            screens: {
+           'mobile': '375px',
+            'tablet': '768px',
+            'desktop': '1220px',
+        },
+          },
+        },
+      }
+    </script>
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <!-- <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+
+</head>
+<body class="bg-[#f9f0ffff] min-h-screen flex items-center justify-center 
+    mobile:bg-[url('./assets/images/background-pattern-mobile.svg')] 
+    tablet:bg-[url('./assets/images/background-pattern-desktop.svg')] 
+    bg-no-repeat bg-contain bg-fixed font-['Work_Sans']">
+
+  <section class="w-full max-w-xl mx-4 tablet:mx-auto rounded-2xl overflow-hidden shadow-xl z-10">
+    <div id="container" class="bg-white px-5 tablet:px-9 py-6 tablet:py-10">
+      <div class="flex items-center gap-4 py-6 tablet:py-4 flex-wrap">
+        <img class="w-8 h-8 tablet:w-10 tablet:h-10" src="./assets/images/icon-star.svg" alt="star">
+        <h1 class="text-2xl tablet:text-4xl font-bold">FAQs</h1>
+      </div>
+      <div id="wrapper" class="flex flex-col space-y-4"></div>
+    </div>
+  </section>
+
+  <script type="module" src="./app.js"></script>
+</body>
+
+</html>
